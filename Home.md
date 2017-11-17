@@ -1,6 +1,7 @@
 Welcome to the Pied-Piper wiki!
 
-* [MVP List](https://github.com/jyschwrtz/Pied-Piper/wiki/MVP-List)
+
+* [MVP List](MVP-List)
 * [Routes](https://github.com/jyschwrtz/Pied-Piper/wiki/Routes)
 * [Component Hierarchy](https://github.com/jyschwrtz/Pied-Piper/wiki/Component-Hierarchy)
 * [Database Schema](https://github.com/jyschwrtz/Pied-Piper/wiki/Database-Schema)
