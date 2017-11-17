@@ -1,11 +1,11 @@
 Database Schema:
 
-Users:
-  id: integer (primary)
-  username: string
-  password_digest: string
-  session_token: string
-  image_url: string
+* Users:
+  * id: integer (primary)
+  * username: string
+  * password_digest: string
+  * session_token: string
+  * image_url: string
 
 Artists:
   id: integer (primary)
