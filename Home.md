@@ -2,9 +2,9 @@ Welcome to the Pied-Piper wiki!
 
 
 * [MVP List](MVP-List)
-* [Routes](https://github.com/jyschwrtz/Pied-Piper/wiki/Routes)
-* [Component Hierarchy](https://github.com/jyschwrtz/Pied-Piper/wiki/Component-Hierarchy)
-* [Database Schema](https://github.com/jyschwrtz/Pied-Piper/wiki/Database-Schema)
-* [Sample State](https://github.com/jyschwrtz/Pied-Piper/wiki/Sample-State)
-* [Wireframes](https://github.com/jyschwrtz/Pied-Piper/wiki/Wireframes)
-* [Pied Piper - Proposal](https://github.com/jyschwrtz/Pied-Piper/wiki/Pied-Piper-Proposal)
+* [Routes](Routes)
+* [Component Hierarchy](Component-Hierarchy)
+* [Database Schema](Database-Schema)
+* [Sample State](Sample-State)
+* [Wireframes](Wireframes)
+* [Pied Piper - Proposal](Pied-Piper-Proposal)
