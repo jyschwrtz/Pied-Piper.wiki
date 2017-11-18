@@ -2,6 +2,6 @@
 * Song/Playlist CRUD
 * Search
 * Continuous play while navigating site
-* Following playlists/Friending users
+* Following playlists/users/artists
 * Bonus: Radio (shuffle play)
 * Bonus: Explore Page
