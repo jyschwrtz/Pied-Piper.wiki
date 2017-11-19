@@ -1,8 +1,11 @@
 Database Schema:
 
-----------------------------
+## Users:
 
-
+| Column Name | Data Type | Details   |
+|-------------|:---------:|:----------|
+|id           |integer    |primary key|
+|username     |string     |           |
 * Users:
   * id: integer (primary)
   * username: string
