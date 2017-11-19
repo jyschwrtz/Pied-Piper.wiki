@@ -63,5 +63,15 @@ Database Schema:
 |-------------|:---------:|:----------|
 |id           |integer    |primary key|
 |follower_id  |integer    |foreign key (user)|
-|followed_user_id|integer    |foreign key (user)|
+|followed_playlist_id|integer    |foreign key (playlist)|
 ### (Joins Table)
+
+## Playlist_follows 
+| Column Name | Data Type | Details   |
+|-------------|:---------:|:----------|
+|id           |integer    |primary key|
+|follower_id  |integer    |foreign key (user)|
+|followed_artist_id|integer    |foreign key (artist)|
+### (Joins Table)
+
+Question: Should the joins tables all be separated into individual joins tables or combined into one with null values?
