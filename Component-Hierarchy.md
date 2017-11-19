@@ -12,18 +12,18 @@
   * State: `session`
   * Components:
     * `SideBarNavContainer` + `SideBarNav`
-      * State: `session` & `entities.users`
+      * State: `session` & `users`
     * `RecentlyPlayedContainer` + `RecentlyPlayed`
-      * State: `session` & `entities.songs`
+      * State: `session` & `songs`
       * `RecentlyPlayedItems`
       
 ## Controls Bar
 * Controls Bar
   * Components:
     * `CurrentSong`
-      * State: `entities.songs`, `entities.artists` 
+      * State: `song`, `artists` 
     * `SongProgress`
-      * State: `entities.songs`
+      * State: `song`
     * `PlayerControls`
     * `VolumeControls`
 
@@ -31,7 +31,7 @@
 ## Browse
 * `BrowseDisplay`
   * Route: `/#/browse/featured`
-  * State: `entities.playlists`
+  * State: `playlists`
   * Components: `PlaylistItem`
   * More routes and displays if time
 
@@ -39,20 +39,36 @@
 * `SearchIndexContainer` + `SearchIndex`
   * Route: `/#/search` (implement `/#/search/recent` if time)
   * State: 
-    * `entities.songs`
-    * `entities.artists`
-    * `entities.users`
-    * `entities.playlists` 
-    * `entities.albums`
+    * `songs`
+    * `artists`
+    * `users`
+    * `playlists` 
+    * `albums`
   * Components: 
     * `SearchBar
     * `NavBar`
     * `SearchIndexContainer` + `SearchIndex`
       * State: 
-        * `entities.songs`
-        * `entities.artists`
-        * `entities.users`
-        * `entities.playlists` 
-        * `entities.albums`
+        * `songs`
+        * `artists`
+        * `users`
+        * `playlists` 
+        * `albums`
       * `SearchIndexItem
 
+## Your Music
+* `Playlists`
+  * Route: `/#/collection/playlists`
+  * State: `playlists`
+
+* `songs`
+  * Route: `/#/collection/songs`
+  * State: `songs`
+
+* `Albums`
+  * Route: `/#/collection/albums`
+  * State: `albums`
+
+* `Artists`
+  * Route: `/#/collection/artists`
+  * State: `artists`
