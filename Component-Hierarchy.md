@@ -61,9 +61,9 @@
         * `albums`
       * `SearchIndexItem
 
-## Your Music
+## Your Music (similar to search results)
 * `Playlists`
-  * Route: `/#/collection/playlists`
+  * Route: `/#/collection/playlists` 
   * State: `playlists`
 
 * `songs`
@@ -77,3 +77,55 @@
 * `Artists`
   * Route: `/#/collection/artists`
   * State: `artists`
+
+## Show Pages
+* User (viewing different user)
+  * Route: `/#/users/:user_id`
+  * State: `user`
+  * Components: 
+    * `User`
+      * `UserControls`
+    * `NavBar`
+    * `BrowseDisplay` (reused from Browse feature?)
+
+* User (current user's account)
+  * Route: `/#/users/:user_id/account`
+  * State: `user`
+  * Components: `UserAccount`
+
+* Playlist
+  * Route: `/#/playlists/:playlist_id` 
+  * State: 
+    * `playlist`
+    * `songs`
+    * `albums`
+    * `artists`
+  * Components:
+    * `Playlist`
+      * `PlaylistControls`
+    * `SongIndex`
+      * `SongIndexItem`
+
+* Album
+  * Route: `/#/albums/:album_id`
+  * State: `album`
+    * `songs`
+    * `album`
+    * `artist`
+  * Components:
+    * `Album`
+      * `AlbumControls`
+    * `SongIndex`
+      * `SongIndexItem`
+
+* `Artists`
+  * Route: `/#/artists/:artist_id`
+  * State: `artists`
+  * Components:
+    * `Artist`
+      * `ArtistControls`
+    * `NavBar`
+    * `SongIndex`
+      * `SongIndexItem`
+    * `AlbumIndex`
+      * `AlbumIndexItem`
