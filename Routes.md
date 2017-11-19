@@ -32,9 +32,17 @@
 * `DELETE /api/playlists/:playlist_id` - delete playlist
 * `PATCH /api/playlists/:playlist_id` - update playlist (with passed in `data`)
 
-### `follows` tables
-* `POST /api/follows`
+### `user_follows`
+* `POST /api/user_follows` - follows user 
+* `DELETE /api/user_follows` - unfollows user
 
+### `playlist_follows`
+* `POST /api/playlist_follows` - follows playlist 
+* `DELETE /api/playlist_follows` - unfollows playlist
+
+### `artist_follows`
+* `POST /api/artist_follows` - follows artist 
+* `DELETE /api/artist_follows` - unfollows artist
 
 ## Frontend Routes
 * `/login`
