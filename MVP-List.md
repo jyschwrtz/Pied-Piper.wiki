@@ -8,5 +8,5 @@
 * Following playlists (users/artists -> bonus)
 
 ## Bonus:
-* Bonus: Radio (shuffle play)
-* Bonus: Explore Page
+* Radio (shuffle play)
+* Explore Page
