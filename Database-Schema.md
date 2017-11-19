@@ -1,5 +1,8 @@
 Database Schema:
 
+----------------------------
+
+
 * Users:
   * id: integer (primary)
   * username: string
