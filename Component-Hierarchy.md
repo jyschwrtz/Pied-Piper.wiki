@@ -14,10 +14,10 @@
     * `Search`
     * `SideBarNavContainer` + `SideBarNav`
       * State: `session`
-    * `RecentlyPlayed`
+    * `RecentlyPlayedContainer` + `RecentlyPlayed`
+      * State: `session` + `entities.songs`
       * `RecentlyPlayedItems`
       
-
 ## Controls Bar
 * Controls Bar
   * Components:
