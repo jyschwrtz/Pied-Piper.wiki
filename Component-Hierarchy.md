@@ -4,21 +4,33 @@
 * Root
   * App
     * Side Bar
-    * Main Content
+    * Main Page
     * Controls Bar (footer)
 
 ## Side Bar
 * `SideBarContainer` + `SideBar`
   * State: `session`
   * Components:
-    * `Search`
     * `SideBarNavContainer` + `SideBarNav`
-      * State: `session`
+      * State: `session` & `entities.users`
     * `RecentlyPlayedContainer` + `RecentlyPlayed`
-      * State: `session` + `entities.songs`
+      * State: `session` & `entities.songs`
       * `RecentlyPlayedItems`
       
 ## Controls Bar
 * Controls Bar
   * Components:
-    * `CurrentSong` 
+    * `CurrentSong`
+      * State: `entities.songs`, `entities.artists` 
+    * `SongProgress`
+      * State: `entities.songs`
+    * `PlayerControls`
+    * `VolumeControls`
+
+**Note**: All other components are rendered inside the Main Page.
+## Browse
+* `BrowseDisplay`
+* featured
+  * Route: /#/browse/featured
+  * State:
+
