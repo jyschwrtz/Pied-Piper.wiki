@@ -26,7 +26,10 @@
 ![Album Show]()
 
 ## Playlist Show
+![Playlist Show]()
 
 ## User Show
+![User Show]()
 
 ## User Show (Current User)
+![Current User Show]()
