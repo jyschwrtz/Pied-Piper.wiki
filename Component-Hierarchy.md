@@ -8,10 +8,15 @@
     * Controls Bar (footer)
 
 ## Side Bar
-* Side Bar
+* `SideBarContainer` + `SideBar`
+  * State: `session`
   * Components:
-    * `RecentlyPlayedContainer` + `RecentlyPlayed`
+    * `Search`
+    * `SideBarNavContainer` + `SideBarNav`
+      * State: `session`
+    * `RecentlyPlayed`
       * `RecentlyPlayedItems`
+      
 
 ## Controls Bar
 * Controls Bar
