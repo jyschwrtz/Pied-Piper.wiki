@@ -30,7 +30,29 @@
 **Note**: All other components are rendered inside the Main Page.
 ## Browse
 * `BrowseDisplay`
-* featured
-  * Route: /#/browse/featured
-  * State:
+  * Route: `/#/browse/featured`
+  * State: `entities.playlists`
+  * Components: `PlaylistItem`
+  * More routes and displays if time
+
+## Search
+* `SearchIndexContainer` + `SearchIndex`
+  * Route: `/#/search` (implement `/#/search/recent` if time)
+  * State: 
+    * `entities.songs`
+    * `entities.artists`
+    * `entities.users`
+    * `entities.playlists` 
+    * `entities.albums`
+  * Components: 
+    * `SearchBar
+    * `NavBar`
+    * `SearchIndexContainer` + `SearchIndex`
+      * State: 
+        * `entities.songs`
+        * `entities.artists`
+        * `entities.users`
+        * `entities.playlists` 
+        * `entities.albums`
+      * `SearchIndexItem
 
