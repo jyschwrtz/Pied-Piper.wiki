@@ -72,3 +72,8 @@
 * `Artists`
   * Route: `/#/collection/artists`
   * State: `artists`
+
+## Session
+* `SessionFormContainer` + `SessionForm`
+  * Route: `/#/login` + `/#/signup`
+  * State: `errors.login`
