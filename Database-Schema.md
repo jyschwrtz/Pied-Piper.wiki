@@ -66,7 +66,7 @@ Database Schema:
 |followed_playlist_id|integer    |foreign key (playlist)|
 ### (Joins Table)
 
-## Playlist_follows 
+## Artist_follows 
 | Column Name | Data Type | Details   |
 |-------------|:---------:|:----------|
 |id           |integer    |primary key|
