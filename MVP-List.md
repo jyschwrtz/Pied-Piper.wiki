@@ -8,5 +8,6 @@
 * Following playlists (users/artists -> bonus)
 
 ## Bonus:
+* Facebook Login
 * Radio (shuffle play)
 * Explore Page
