@@ -1,5 +1,6 @@
-Welcome to the Pied-Piper wiki!
+Welcome to the Pied Piper wiki!
 
+# Pied Piper Design Documents
 
 * [MVP List](MVP-List)
 * [Wireframes](Wireframes)
