@@ -27,6 +27,11 @@
     * `PlayerControls`
     * `VolumeControls`
 
+## Session
+* `SessionFormContainer` + `SessionForm`
+  * Route: `/#/login` + `/#/signup`
+  * State: `errors.login`
+
 **Note**: All other components are rendered inside the Main Page.
 ## Browse
 * `BrowseDisplay`
@@ -72,8 +77,3 @@
 * `Artists`
   * Route: `/#/collection/artists`
   * State: `artists`
-
-## Session
-* `SessionFormContainer` + `SessionForm`
-  * Route: `/#/login` + `/#/signup`
-  * State: `errors.login`
