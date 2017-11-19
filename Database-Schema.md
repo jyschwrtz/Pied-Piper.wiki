@@ -16,7 +16,7 @@ Database Schema:
 |name         |string     |           |
 |image_url    |string     |           |
 
-## Artists
+## Albums
 | Column Name | Data Type | Details   |
 |-------------|:---------:|:----------|
 |id           |integer    |primary key|
@@ -26,22 +26,42 @@ Database Schema:
 |image_url    |string     |           |
 |artist_id    |integer    |foreign key|
 
-* Albums:
-  * id: integer (primary)
-  * title: string
-  * year: integer
-  * genre: string #model validation of certain type
-  * image_url: string
-  * artist_id: integer #foreign_key
+## Songs
+| Column Name | Data Type | Details   |
+|-------------|:---------:|:----------|
+|id           |integer    |primary key|
+|song_name    |string     |           |
+|length       |integer    |do I need this?|
+|filename     |string     |           |
+|artist_id    |integer    |foreign key|
+|album_id     |integer    |foreign key, allow_nil: true - artist singles?|
 
-* Songs:
-  * id: integer (primary)
-  * song_name: string
-  * length: integer #Not sure this is needed...
-  * album_id: integer #foreign_key
+## Playlists
+| Column Name | Data Type | Details   |
+|-------------|:---------:|:----------|
+|id           |integer    |primary key|
+|playlist_name|string     |           |
+|owner_id     |integer    |foreign key|
 
-* Playlists:
-  * id: integer (primary)
-  * song_ids: integer #foreign_key
-  * owner_id: integer #foreign_key #user
-  * follower_id: integer #foreign_key #user
+## Playlist Songs
+| Column Name | Data Type | Details   |
+|-------------|:---------:|:----------|
+|id           |integer    |primary key|
+|song_id      |integer    |foreign key|
+|playlist_id  |integer    |foreign key|
+
+## User_follows 
+| Column Name | Data Type | Details   |
+|-------------|:---------:|:----------|
+|id           |integer    |primary key|
+|follower_id  |integer    |foreign key (user)|
+|followed_user_id|integer    |foreign key (user)|
+### (Joins Table)
+
+## Playlist_follows 
+| Column Name | Data Type | Details   |
+|-------------|:---------:|:----------|
+|id           |integer    |primary key|
+|follower_id  |integer    |foreign key (user)|
+|followed_user_id|integer    |foreign key (user)|
+### (Joins Table)
