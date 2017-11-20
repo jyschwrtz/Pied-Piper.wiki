@@ -1,11 +1,14 @@
-## Main:
-* New account creation, login, and guest/demo login
-* A production README
-* Hosting on Heroku
-* Song/Playlist CRUD
-* Search (for users, artists, playlists, & albums in one search function ? OR just one of these?)
-* Continuous play while navigating site
-* Following playlists (users/artists -> bonus)
+# MVP List
+
+Pied Piper, a Spotify clone, is a music streaming application that allows users to stream music continuously 
+
+### 1. New account creation, login, and guest/demo login
+### 2. A production README
+### 3. Hosting on Heroku
+### 4. Song/Playlist CRUD
+### 5. Search (for users, artists, playlists, & albums in one search function ? OR just one of these?)
+### 6. Continuous play while navigating site
+### 7. Following playlists (users/artists -> bonus)
 
 ## Bonus:
 * Facebook Login
