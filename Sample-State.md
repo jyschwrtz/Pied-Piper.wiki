@@ -37,12 +37,10 @@
             1: {
               id: 1,
               name: "artist-name",
-              followers: [1, 3, 4]
             }
             2: {
               id: 2,
               name: "artist-name2",
-              followers: [2, 3, 4]
             }
           }
           users: {
@@ -51,7 +49,6 @@
               username: "username",
               img_url: "profile-picture-url",
               users_following: [2, 3, 4],
-              artists_following: [1, 2],
               playlists_following: [2, 4],
               followers: [2, 3, 4]
             }
@@ -60,7 +57,6 @@
               username: "username2",
               img_url: "profile-picture-url2",
               users_following: [2, 3, 4],
-              artists_following: [1, 2],
               playlists_following: [1, 4],
               followers: [1, 4]
             }
@@ -88,6 +84,7 @@
         }
         session: {
           id: 20,
+          song_history: [3, 1, 2]
           current_playlist: 1, //is this needed?
           current_album: 1, //is this needed?
           current_song: 1,
