@@ -16,12 +16,12 @@
     * `RecentlyPlayedContainer` + `RecentlyPlayed`
       * State: `session` & `songs`
       * `RecentlyPlayedItems`
-      
+
 ## Controls Bar
 * Controls Bar
   * Components:
     * `CurrentSong`
-      * State: `song`, `artists` 
+      * State: `song`, `artists`
     * `SongProgress`
       * State: `song`
     * `PlayerControls`
@@ -43,46 +43,34 @@
 ## Search
 * `SearchIndexContainer` + `SearchIndex`
   * Route: `/#/search` (implement `/#/search/recent` if time)
-  * State: 
+  * State:
     * `songs`
-    * `artists`
     * `users`
-    * `playlists` 
-    * `albums`
-  * Components: 
+    * `playlists`
+  * Components:
     * `SearchBar
     * `NavBar`
     * `SearchIndexContainer` + `SearchIndex`
-      * State: 
+      * State:
         * `songs`
-        * `artists`
         * `users`
-        * `playlists` 
-        * `albums`
+        * `playlists`
       * `SearchIndexItem
 
 ## Your Music (similar to search results)
 * `Playlists`
-  * Route: `/#/collection/playlists` 
+  * Route: `/#/collection/playlists`
   * State: `playlists`
 
 * `songs`
   * Route: `/#/collection/songs`
   * State: `songs`
 
-* `Albums`
-  * Route: `/#/collection/albums`
-  * State: `albums`
-
-* `Artists`
-  * Route: `/#/collection/artists`
-  * State: `artists`
-
 ## Show Pages
 * User (viewing different user)
   * Route: `/#/users/:user_id`
   * State: `user`
-  * Components: 
+  * Components:
     * `User`
       * `UserControls`
     * `NavBar`
@@ -94,38 +82,12 @@
   * Components: `UserAccount`
 
 * Playlist
-  * Route: `/#/playlists/:playlist_id` 
-  * State: 
+  * Route: `/#/playlists/:playlist_id`
+  * State:
     * `playlist`
     * `songs`
-    * `albums`
-    * `artists`
   * Components:
     * `Playlist`
       * `PlaylistControls`
     * `SongIndex`
       * `SongIndexItem`
-
-* Album
-  * Route: `/#/albums/:album_id`
-  * State: `album`
-    * `songs`
-    * `album`
-    * `artist`
-  * Components:
-    * `Album`
-      * `AlbumControls`
-    * `SongIndex`
-      * `SongIndexItem`
-
-* `Artists`
-  * Route: `/#/artists/:artist_id`
-  * State: `artists`
-  * Components:
-    * `Artist`
-      * `ArtistControls`
-    * `NavBar`
-    * `SongIndex`
-      * `SongIndexItem`
-    * `AlbumIndex`
-      * `AlbumIndexItem`
