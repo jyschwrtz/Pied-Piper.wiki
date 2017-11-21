@@ -17,14 +17,6 @@
 * `GET /api/songs` - returns relevant songs (filtered by `data`/`params`)
 * `GET /api/songs/:song_id` - returns song
 
-### `artists`
-* `GET /api/artists` - returns relevant artists (filtered by `data`/`params`)
-* `GET /api/artists/:artist_id` - returns artist
-
-### `albums`
-* `GET /api/albums` - returns relevant albums (filtered by `data`/`params`)
-* `GET /api/albums/:album_id` - returns album
-
 ### `playlists`
 * `GET /api/playlists` - returns relevant playlists (filtered by `data`/`params`)
 * `GET /api/playlists/:playlist_id` - returns playlist
@@ -33,16 +25,12 @@
 * `PATCH /api/playlists/:playlist_id` - update playlist (with passed in `data`)
 
 ### `user_follows`
-* `POST /api/user_follows` - follows user 
+* `POST /api/user_follows` - follows user
 * `DELETE /api/user_follows` - unfollows user
 
 ### `playlist_follows`
-* `POST /api/playlist_follows` - follows playlist 
+* `POST /api/playlist_follows` - follows playlist
 * `DELETE /api/playlist_follows` - unfollows playlist
-
-### `artist_follows`
-* `POST /api/artist_follows` - follows artist 
-* `DELETE /api/artist_follows` - unfollows artist
 
 ## Frontend Routes
 * `/login`
@@ -51,10 +39,6 @@
 * `/search`
 * `/collections/playlists` View current user's playlists
 * `/collections/songs` View current user's songs
-* `/collections/albums` View current user's albums
-* `/collections/artists` View current user's artists
 * `/playlists/:playlistId` View playlist
-* `/albums/:albumId` View album
-* `/artists/:artistId` View artist
 * `/users/:userId` View user
 * `/users/:userId/account` View user account
