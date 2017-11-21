@@ -5,6 +5,7 @@ Database Schema:
 |-------------|:---------:|:----------|
 |id           |integer    |primary key|
 |username     |string     |           |
+|email        |string     |           |
 |password_digest|string   |           |
 |session_token  |string   |           |
 |image_url    |string     |           |
