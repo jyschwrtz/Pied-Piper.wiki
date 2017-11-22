@@ -2,7 +2,7 @@ Welcome to the Pied Piper wiki!
 
 # Pied Piper Design Documents
 
-[Pied Piper Heroku]() (this link does not work yet)
+[Pied Piper Heroku](https://pied-piper-spotify-clone.herokuapp.com/#/)
 
 * [MVP List](MVP-List)
 * [Wireframes](Wireframes)
