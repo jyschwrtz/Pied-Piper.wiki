@@ -27,7 +27,6 @@ Database Schema:
 |length       |integer    |do I need this?|
 |filename     |string     |           |
 |artist_id    |integer    |foreign key|
-|album_id  |integer    |foreign key, allow_nil: true - artist singles?|
 * `belongs_to :artist` (user)
 * `belongs_to :album` (playlist)
 * `has_many :playlist_songs`
