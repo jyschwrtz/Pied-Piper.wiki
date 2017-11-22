@@ -11,7 +11,7 @@ Database Schema:
 |image_url    |string     |           |
 * `has_many :playlists`
 <!-- * `has_many :albums` (playlists, if an artist) -->
-<!-- * `has_many :songs` (if an artist) -->
+* `has_many :songs` (if an artist)
 * `has_many :user_follows`
 * `has_many :followed_users` (through user_follows)
 * `has_many :user_followers`
