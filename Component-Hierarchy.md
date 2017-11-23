@@ -3,9 +3,11 @@
 ## Functional Component Hierarchy
 * Root
   * App
-    * Side Bar
-    * Main Page
-    * Controls Bar (footer)
+    * Greeting (Splash Page)
+    * Music Player
+      * Side Bar
+      * Main Page
+      * Controls Bar (footer)
 
 ## Side Bar
 * `SideBarContainer` + `SideBar`
