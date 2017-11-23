@@ -22,7 +22,7 @@
 * `GET /api/playlists/:playlist_id` - returns playlist
 * `POST /api/users/:user_id/playlists` - create playlist (with passed in `data`)
 * `DELETE /api/playlists/:id` - delete playlist
-* `PATCH /api/users/:user_id/playlists/:id` - update playlist (with passed in `data`)
+* `PATCH /api/playlists/:id` - update playlist (with passed in `data`)
 
 ### `user_follows`
 * `POST /api/user_follows` - follows user
