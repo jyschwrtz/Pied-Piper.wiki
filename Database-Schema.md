@@ -28,7 +28,7 @@ Database Schema:
 |filename     |string     |           |
 |artist_id    |integer    |foreign key|
 * `belongs_to :artist` (user)
-* `belongs_to :album` (playlist)
+<!-- * `belongs_to :album` (playlist) -->
 * `has_many :playlist_songs`
 * `has_many :playlists` (through playlist_songs)
 
