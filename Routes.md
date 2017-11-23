@@ -24,6 +24,10 @@
 * `DELETE /api/playlists/:id` - delete playlist
 * `PATCH /api/playlists/:id` - update playlist (with passed in `data`)
 
+### `playlist_songs`
+* `POST /api/playlists/:playlist_id/playlist_songs`
+* `DELETE /api/playlists/:playlist_id/playlist_songs/:id`
+
 ### `user_follows`
 * `POST /api/user_follows` - follows user
 * `DELETE /api/user_follows` - unfollows user
